@@ -1,0 +1,14 @@
+.btn-primary {
+  color: #fffc46fd;
+  font-weight: bold;
+  padding: 16px;
+  background-color: #6ec2b7;
+  border-radius: 5px;
+  box-shadow: 3px 3px 3px #00ffc8;
+  transition: 0.3s
+}
+
+.btn-primary:hover {
+ color:#00ffc8;
+ background-color: #fffc46fd;
+}

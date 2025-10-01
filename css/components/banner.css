@@ -1,0 +1,24 @@
+.banner {
+  background-size: cover;
+  padding: 200px 0;
+  background-position: center;
+  background-position: left 20px top -20px;
+}
+
+.banner h1 {
+  color: #ffe602ad;
+  font-size: 40px;
+  font-weight: bolder;
+  text-shadow: 0px 5px 5px #5ef071;
+  font-family: "UnifrakturMaguntia", cursive;
+}
+
+.banner p {
+  color: #5ef071;
+  font-size: 30px;
+  font-weight: bolder;
+  font-style: italic;
+  text-shadow: 3px 3px 3px #ffe600dc;
+  opacity: 0.6;
+  font-family: "UnifrakturMaguntia", cursive;
+}
